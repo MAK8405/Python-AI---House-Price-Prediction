@@ -43,7 +43,7 @@ tags:
 
 - [x] Understand Features and Targets
 - [x] Separate input features (`X`) and target (`y`)
-- [ ] Split the dataset into training and testing sets
+- [x] Split the dataset into training and testing sets
 - [ ] Create a Linear Regression model
 - [ ] Train the model using `fit()`
 - [ ] Make predictions using `predict()`
